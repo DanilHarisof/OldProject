@@ -1,0 +1,21 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.Step1Client">
+
+    <StackPanel Margin="24" Spacing="10">
+        <TextBlock Text="Поиск клиента:" />
+        <TextBox />
+
+        <TextBlock Text="ФИО:" />
+        <TextBox />
+
+        <TextBlock Text="Телефон:" />
+        <TextBox />
+
+        <StackPanel Orientation="Horizontal">
+            <Button Name="Undo" Content="Назад" Click="Undo_OnClick" />
+            <Button Name="Next" Content="Далее" Click="NextClicked" />
+        </StackPanel>
+    </StackPanel>
+
+</UserControl>

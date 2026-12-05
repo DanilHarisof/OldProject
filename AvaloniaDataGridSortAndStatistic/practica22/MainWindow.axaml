@@ -1,0 +1,45 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="450"
+		x:Class="practica22.MainWindow"
+		Title="practica22">
+	<StackPanel>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Margin="0 5">Брэнд </TextBlock>
+			<ComboBox Margin="5 0" Name="BrandCB" SelectionChanged="BrandCB_SelectionChanged"></ComboBox>
+
+			<TextBlock Margin="0 5">Модель: </TextBlock>
+			<TextBox Margin="5 0" Name="ModelTB" TextChanged="ModelTB_TextChanged"></TextBox>
+
+			<TextBlock Margin="0 5">Тип: </TextBlock>
+			<ComboBox Margin="5 0" Name="TypeCB" SelectionChanged="TypeCB_SelectionChanged"></ComboBox>
+
+			<TextBlock Margin="0 5">Цена: </TextBlock>
+			<ComboBox Margin="5 0" Name="CostCB" SelectionChanged="CostCB_SelectionChanged">
+				<ComboBoxItem>менее 1000</ComboBoxItem>
+				<ComboBoxItem>1000-3000</ComboBoxItem>
+				<ComboBoxItem>3000-6000</ComboBoxItem>
+				<ComboBoxItem>более 60000</ComboBoxItem>
+			</ComboBox>
+
+			<TextBlock Margin="0 5">Размер: </TextBlock>
+			<ComboBox Margin="5 0" Name="SizeCB" SelectionChanged="SizeCB_SelectionChanged"></ComboBox>
+
+			<TextBlock Margin="0 5">Сортировка: </TextBlock>
+			<ComboBox Margin="5 0" Name="SortCB" SelectionChanged="SortCB_SelectionChanged">
+				<ComboBoxItem>по цене по возрастанию</ComboBoxItem>
+				<ComboBoxItem>по цене по убыванию</ComboBoxItem>
+				<ComboBoxItem>по размеру</ComboBoxItem>
+			</ComboBox>
+
+			<Button Margin="5 0" Name="Reset" Click="Reset_Click">Сбросить</Button>
+		</StackPanel>
+
+		<DataGrid Name="ShoesDG" AutoGenerateColumns="True"></DataGrid>
+
+		<Label>Нашлось:</Label>
+		<Label Name="Output"></Label>
+	</StackPanel>
+</Window>

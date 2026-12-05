@@ -1,0 +1,282 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		x:Class="Practica11.MainWindow"
+		Title="Карточка сотрудника">
+
+	<Grid ColumnDefinitions="35*, 65*" RowDefinitions="82*, 18*" Background="LightGray">
+		<TabControl Grid.Column="1" Grid.Row="0">
+						<!--Вкладка состав семьи-->
+			<TabItem Header="Состав семьи">
+				
+			</TabItem>
+
+
+
+			<!--Вкладка должности-->
+			<TabItem Header="Должности"> 
+				<StackPanel Orientation="Vertical">
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Штатное расписание:</TextBlock>
+						<TextBox></TextBox>
+						<TextBlock Margin="80 0 0 0">Характер работы:</TextBlock>
+						<ComboBox>
+							<ComboBoxItem>Постоянно</ComboBoxItem>
+							<ComboBoxItem>Переменно</ComboBoxItem>
+							<ComboBoxItem>Фиксированно</ComboBoxItem>
+						</ComboBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Принят на работу c:</TextBlock>
+						<TextBox Margin="15 0 10 0" Width="140"></TextBox>
+						<TextBlock>по</TextBlock>
+						<TextBox Width="170"></TextBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock Margin="0 8 0 0">Ставка:</TextBlock>
+						<TextBlock Margin="50 8 0 0">Оклад тн:</TextBlock>
+						<TextBlock Margin="50 8 0 0">Надбавка тн:</TextBlock>
+						<TextBlock Margin="50 8 0 0">Зарплата тн:</TextBlock>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBox Margin="0" Width="75"></TextBox>
+						<TextBlock>*</TextBlock>
+						<TextBox Margin="0" Width="110"></TextBox>
+						<TextBlock>+</TextBlock>
+						<TextBox Margin="0" Width="130"></TextBox>
+						<TextBlock>=</TextBlock>
+						<TextBox Margin="0" Width="150"></TextBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Договор №</TextBlock>
+						<TextBox Margin="4 10" Width="110"></TextBox>
+						<TextBlock>от</TextBlock>
+						<TextBox Width="116"></TextBox>
+					</StackPanel>
+					<TextBlock Margin="0 0 0 0">Основание приема на работу:</TextBlock>
+					<TextBox Margin="0 0 0 4"></TextBox>
+					<StackPanel Orientation="Horizontal">
+						<CheckBox>Уволен</CheckBox>
+						<Button Margin="4 0">
+							<StackPanel Orientation="Horizontal">
+								<Image Source="\folder-27_icon-icons.com_62051.png" Width="15"></Image>
+								<TextBlock>Приказ о приеме на работу</TextBlock>
+							</StackPanel>
+						</Button>
+						<Button>
+							<StackPanel Orientation="Horizontal">
+								<Image Source="\open_256_icon-icons.com_76002.png" Width="15"></Image>
+								<TextBlock>Приказ об увольнении</TextBlock>
+							</StackPanel>
+						</Button>
+					</StackPanel>
+				</StackPanel></TabItem>
+
+
+
+			<!--Вкладка Документы-->
+			<TabItem Header="Документы">
+			
+			</TabItem>
+
+
+
+			<!--Вкладка образование-->
+			<TabItem Header="Образование">
+				<StackPanel Orientation="Vertical">
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Код документа:</TextBlock>
+						<ComboBox Margin="15 0">
+							<ComboBoxItem>001</ComboBoxItem>
+							<ComboBoxItem>002</ComboBoxItem>
+							<ComboBoxItem>003</ComboBoxItem>
+							<ComboBoxItem>004</ComboBoxItem>
+						</ComboBox>
+						<TextBlock Margin="70 0 0 0">Год окончания:</TextBlock>
+						<TextBox Width="90"></TextBox>
+					</StackPanel>
+
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Учреждение</TextBlock>
+						<TextBox Margin="36 0" Width="350"></TextBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Квалификация</TextBlock>
+						<TextBox Margin="22 5" Width="350"></TextBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Специальность</TextBlock>
+						<TextBox Margin="15 0" Width="350"></TextBox>
+					</StackPanel>
+				</StackPanel>
+			</TabItem>
+
+
+
+			<!--Вкладка основные данные-->
+			<TabItem Header="Основные данные">
+				<!--"Основные данные", всё до места рождения -->
+				<StackPanel Orientation="Vertical">
+					<StackPanel Orientation="Horizontal">
+						<TextBlock Margin="0 10">Таб №</TextBlock>
+						<TextBox Margin="15 0"></TextBox>
+						<TextBlock Margin="40 10 10 5">Пол:</TextBlock>
+						<RadioButton Margin="15 0">муж</RadioButton>
+						<RadioButton>жен</RadioButton>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Фамилия:</TextBlock>
+						<TextBlock Margin="100 0 120 0">Имя:</TextBlock>
+						<TextBlock>Отчество:</TextBlock>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal" Margin="0 0 0 10">
+						<TextBox Width="150" Margin="0"></TextBox>
+						<TextBox Width="138" Margin="14 0"></TextBox>
+						<TextBox Width="170"></TextBox>
+					</StackPanel>
+					<StackPanel Orientation="Horizontal">
+						<!--Левая сторона места рождения (основные данные)-->
+						<GroupBox Height="167" Width="260" Margin="0 0 30 0">
+							<StackPanel Orientation="Vertical">
+								<TextBlock>Место рождения</TextBlock>
+								<StackPanel Orientation="Horizontal">
+									<TextBlock Margin="0 5">Страна:</TextBlock>
+									<TextBox Margin="40 0" Width="150"></TextBox>
+								</StackPanel>
+								<StackPanel Orientation="Horizontal">
+									<TextBlock Margin="0 10">Город:</TextBlock>
+									<TextBox Margin="49 5" Width="150"></TextBox>
+								</StackPanel>
+								<StackPanel Orientation="Horizontal">
+									<TextBlock Margin="0 5">Район:</TextBlock>
+									<TextBox Margin="48 0" Width="150"></TextBox>
+								</StackPanel>
+								<StackPanel Orientation="Horizontal">
+									<TextBlock Margin="0 10">Область:</TextBlock>
+									<TextBox Margin="32 5" Width="150"></TextBox>
+								</StackPanel>
+							</StackPanel>
+						</GroupBox>
+						<!--Правая сторона места рождения (основные данные)-->
+						<StackPanel Orientation="Vertical">
+							<TextBlock>Дата рождения</TextBlock>
+							<TextBox Margin="0 0"></TextBox>
+							<TextBlock>Семейное положение:</TextBlock>
+							<ComboBox Width="200" Margin=" 0 0">
+								<ComboBoxItem>Женат (замужем)</ComboBoxItem>
+								<ComboBoxItem>Не женат (любит фембоев)</ComboBoxItem>
+							</ComboBox>
+							<TextBlock>Образование:</TextBlock>
+							<ComboBox Width="200" Margin=" 0 0">
+								<ComboBoxItem>Высшее образование</ComboBoxItem>
+								<ComboBoxItem>Низшее образование</ComboBoxItem>
+							</ComboBox>
+						</StackPanel>
+					</StackPanel>
+				</StackPanel>
+			</TabItem>
+
+
+
+			<!--Вкладка дополнительные данные-->
+			<TabItem Header="Дополнительные данные">
+				<StackPanel Orientation="Vertical">
+					<TextBlock>ИНН</TextBlock>
+					<TextBox Width="150" HorizontalAlignment="Left" Margin="0"></TextBox>
+
+					<GroupBox Header="Место регистрации" Margin="0 5">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Margin="10 0">Индекс:</TextBlock>
+								<TextBlock Margin="130 0">Адрес:</TextBlock>
+							</StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBox Margin="10 0" Width="145"></TextBox>
+								<TextBox Margin="40 0" Width="245"></TextBox>
+							</StackPanel>
+						</StackPanel>
+					</GroupBox>
+
+					<GroupBox Header="Место жительства фактическое">
+						<StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBlock Margin="10 0">Индекс:</TextBlock>
+								<TextBlock Margin="130 0">Адрес:</TextBlock>
+							</StackPanel>
+							<StackPanel Orientation="Horizontal">
+								<TextBox Margin="10 0" Width="145"></TextBox>
+								<TextBox Margin="40 0" Width="245"></TextBox>
+							</StackPanel>
+						</StackPanel>
+					</GroupBox>
+					<StackPanel Orientation="Horizontal">
+						<TextBlock Margin="0 15">Телефон</TextBlock>
+						<TextBox Margin="10 10 0 5" Width="380"></TextBox>
+					</StackPanel>
+				</StackPanel>
+			</TabItem>
+		</TabControl>
+
+
+
+		<!--Левая панель (фото даника)-->
+		<StackPanel Margin="10 0" Orientation="Vertical" Grid.Column="0" Grid.Row="0" Grid.RowSpan ="2">
+			<Border BorderBrush="Black" BorderThickness="2" Height="250" Width="250" Margin="0 20">
+				<Image Source="\photo.png" Height="230" Width="250" Margin="0 15"></Image>
+			</Border>
+			<Button>Выбрать фото</Button>
+			<Button Width="220" Height="33" Margin="0 8">
+				<StackPanel Orientation="Horizontal">
+					<Image Source="\istockphoto-471026412-612x612.jpg" Width="15"></Image>
+					<TextBlock>Штатное расписание</TextBlock>
+				</StackPanel>
+			</Button>
+			<Button Width="220" Height="33">
+				<StackPanel Orientation="Horizontal">
+					<Image Source="\85db232a0e2f4d7ec93db9bcedeb97d8.jpg" Width="15"></Image>
+					<TextBlock>Отпуска работника</TextBlock>
+				</StackPanel>
+			</Button>
+			<Button Width="220" Height="33" Margin="0 8">
+				<StackPanel Orientation="Horizontal">
+					<Image Source="\scale_1200.png" Width="15"></Image>
+					<TextBlock>Командировки работника</TextBlock>
+				</StackPanel>
+			</Button>
+		</StackPanel>
+
+
+
+		<!--нижние кнопки-->
+		<StackPanel Grid.Column="1" Grid.Row="1">
+			<Button Width="200" Height="33" Margin="0 5">
+				<StackPanel Orientation="Horizontal">
+					<Image Source="\channels4_profile (1).jpg" Width="15"></Image>
+					<TextBlock>Поощрения работника</TextBlock>
+				</StackPanel>
+			</Button>
+			<StackPanel Orientation="Horizontal">
+				<Button Width="200" Height="33">
+					<StackPanel Orientation="Horizontal">
+						<Image Source="\vector-printer-icon.jpg" Width="15"></Image>
+						<TextBlock>Печать личной карточки</TextBlock>
+					</StackPanel>
+				</Button>
+				<Button Height="33" Margin="130 0 0 0">
+					<StackPanel Orientation="Horizontal">
+						<Image Source="\check-mark-icon-red-tick-symbol-free-vector.jpg" Width="15"></Image>
+						<TextBlock>Ок</TextBlock>
+					</StackPanel>
+				</Button>
+				<Button Height="33" Margin="10 0 0 0">
+					<StackPanel Orientation="Horizontal">
+						<Image Source="\Flat_cross_icon.svg.png" Width="15"></Image>
+						<TextBlock>Отмена</TextBlock>
+					</StackPanel>
+				</Button>
+			</StackPanel>
+		</StackPanel>
+	</Grid>
+</Window>

@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="85db232a0e2f4d7ec93db9bcedeb97d8.jpg" />
+    <None Remove="channels4_profile %281%29.jpg" />
+    <None Remove="check-mark-icon-red-tick-symbol-free-vector.jpg" />
+    <None Remove="Flat_cross_icon.svg.png" />
+    <None Remove="folder-27_icon-icons.com_62051.png" />
+    <None Remove="istockphoto-471026412-612x612.jpg" />
+    <None Remove="open_256_icon-icons.com_76002.png" />
+    <None Remove="photo.png" />
+    <None Remove="scale_1200.png" />
+    <None Remove="vector-printer-icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="85db232a0e2f4d7ec93db9bcedeb97d8.jpg" />
+    <AvaloniaResource Include="channels4_profile (1).jpg" />
+    <AvaloniaResource Include="check-mark-icon-red-tick-symbol-free-vector.jpg" />
+    <AvaloniaResource Include="folder-27_icon-icons.com_62051.png" />
+    <AvaloniaResource Include="istockphoto-471026412-612x612.jpg" />
+    <AvaloniaResource Include="open_256_icon-icons.com_76002.png" />
+    <AvaloniaResource Include="scale_1200.png" />
+    <AvaloniaResource Include="vector-printer-icon.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.0.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.0.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.0.1" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.0.1" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.1">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="GroupBox.Avalonia" Version="12.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Flat_cross_icon.svg.png" />
+    <AvaloniaResource Include="photo.png" />
+  </ItemGroup>
+</Project>

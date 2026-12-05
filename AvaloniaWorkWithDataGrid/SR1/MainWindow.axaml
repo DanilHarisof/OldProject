@@ -1,0 +1,27 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="SR1.MainWindow"
+        Title="SR1">
+  
+    <StackPanel>
+        
+
+        <!-- Панель управления -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="10">
+            <TextBlock Text="Поиск по группе:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <TextBox x:Name="txtSearchGroup" Width="120" Padding="2" TextChanged="txtSearchGroup_TextChanged"/>
+
+            <Button Content="Сортировать по ср. баллу" Click="BtnSort_Click" Margin="5,0" Padding="10,2"/>
+            <Button Content="Показать всех (Сброс)" Click="BtnReset_Click" Margin="5,0" Padding="10,2"/>
+        </StackPanel>
+
+        <!-- DataGrid без колонок и без Binding в XAML -->
+        <DataGrid x:Name="dataGrid" Grid.Row="1" Margin="10" AutoGenerateColumns="False" IsReadOnly="True"/>
+
+        <!-- Вывод статистики -->
+        <TextBlock x:Name="txtResult" TextWrapping="Wrap" LineHeight="22"/>
+    </StackPanel>
+</Window>

@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Вывод и ввод данных/Вывод и ввод данных.csproj" Id="91761779-b23f-4b6d-a94a-31ccb9efe710" />
+  <Project Path="Думы даника/Думы даника.csproj" Id="1d7be4e6-1196-420d-8e34-dfc88bcf4913" />
+  <Project Path="Классы и сопутствующее/Классы и сопутствующее.csproj" Id="33ecfd09-f945-4090-b898-3768a7d05f37" />
+  <Project Path="Массивы, списки, словари/Массивы, списки, словари.csproj" Id="c0587f85-f27b-4d0c-b94e-6078baa45ceb" />
+  <Project Path="Разные дополнения/Разные дополнения.csproj" Id="d99e5b0f-709c-418c-b14b-f4adba157891" />
+  <Project Path="Статичные методы/Статичные методы.csproj" Id="c6124365-c3fc-4089-8dd1-bbee43206c0e" />
+  <Project Path="СТроки и символы/СТроки и символы.csproj" Id="28ac040f-ec1f-4f53-b9ac-fe0fda1018fd" />
+  <Project Path="Условия/Условия.csproj" Id="eaf0a374-b205-44ef-8915-1a309aaee27b" />
+  <Project Path="Циклы/Циклы.csproj" Id="b59c8fb2-b9cb-4a6b-b675-9e6a09e1292f" />
+  <Project Path="Этап 1/Типы данных и операции.csproj" Id="e92cfbc8-ba91-4dd0-8321-a37d14a91034" />
+</Solution>

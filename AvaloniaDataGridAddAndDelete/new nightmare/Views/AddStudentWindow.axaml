@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Width="400" Height="150"
+        x:Class="new_nightmare.AddStudentWindow"
+        Title="AddStudentWindow">
+  <StackPanel>
+	  <StackPanel Orientation="Horizontal">
+		  <TextBlock>Имя</TextBlock>
+          <TextBox Name="FIO"></TextBox>
+      </StackPanel>
+
+      <StackPanel Orientation="Horizontal">
+		  <TextBlock>День рождения</TextBlock>
+          <DatePicker Name="Birthday"></DatePicker>
+      </StackPanel>
+
+      <StackPanel Orientation="Horizontal">
+		  <TextBlock>Средний бал</TextBlock>
+          <TextBox Name="AvgScore"></TextBox>
+      </StackPanel>
+
+      <StackPanel Orientation="Horizontal">
+		  <TextBlock>Код группы</TextBlock>
+          <TextBox Name="GroupID"></TextBox>
+      </StackPanel>
+
+      <Button Name="AddBtn" Click="AddBtn_Click">Добавить</Button>
+  </StackPanel>
+</Window>

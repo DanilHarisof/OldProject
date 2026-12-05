@@ -1,0 +1,32 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.ZayavkaCard">
+
+    <TabControl>
+        <TabItem Foreground="White" Header="Описание">
+            <StackPanel Margin="16" Spacing="10">
+                <TextBlock Foreground="White" Text="Неисправность:" />
+                <TextBox Foreground="White" Height="80" />
+                <TextBlock Foreground="White" Text="Комментарий:" />
+                <TextBox />
+            </StackPanel>
+        </TabItem>
+        
+        <TabItem Foreground="White" Header="История">
+            <StackPanel Margin="16" Spacing="6">
+                <TextBlock Foreground="White" Text="10.09 — Заявка принята" />
+                <TextBlock Foreground="White" Text="11.09 — Передана мастеру" />
+                <TextBlock Foreground="White" Text="12.09 — Диагностика завершена" />
+            </StackPanel>
+        </TabItem>
+        
+        <TabItem Foreground="White" Header="Запчасти">
+            <ListBox Margin="16" Background="DarkGray">
+                <ListBoxItem Foreground="White">Термопаста 1 шт</ListBoxItem>
+                <ListBoxItem Foreground="White">Кулер 1 шт</ListBoxItem>
+            </ListBox>
+        </TabItem>
+        
+    </TabControl>
+
+</UserControl>

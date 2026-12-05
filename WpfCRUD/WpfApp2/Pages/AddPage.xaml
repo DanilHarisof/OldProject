@@ -1,0 +1,25 @@
+﻿<Window x:Class="WpfApp2.Pages.AddPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2.Pages"
+        mc:Ignorable="d"
+        Title="AddPage" Height="350" Width="400">
+    <StackPanel>
+        <TextBlock Margin="5">Фио студента</TextBlock>
+        <TextBox Margin="5 5" Name="FioTBox"></TextBox>
+
+        <TextBlock Margin="5">Дата рождения</TextBlock>
+        <DatePicker Margin="5 5" Name="BirthdayDP"></DatePicker>
+
+        <TextBlock Margin="5">Средний балл</TextBlock>
+        <TextBox Margin="5 5" Name="AvgMarkTBox"></TextBox>
+
+        <TextBlock Margin="5">Группа</TextBlock>
+        <ComboBox Margin="5 5" Name="GroupsCB"></ComboBox>
+        
+
+        <Button Margin="5 5" Name="AddBtn" Click="AddBtn_Click">Добавить</Button>
+    </StackPanel>
+</Window>

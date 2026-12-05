@@ -1,0 +1,18 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.Step3Cost">
+    
+    <StackPanel Margin="24" Spacing="10">
+        <TextBlock Text="Стоимость:"/>
+        <TextBox/>
+        
+        <TextBlock Text="Срок готовности:"/>
+        <DatePicker/>
+        
+        <StackPanel Orientation="Horizontal">
+            <Button Name="Undo" Content="Назад" Click="Undo_OnClick" />
+            <Button Name="Save" Content="Сохранить" Click="SaveClicked" />
+        </StackPanel>
+    </StackPanel>
+    
+</UserControl>

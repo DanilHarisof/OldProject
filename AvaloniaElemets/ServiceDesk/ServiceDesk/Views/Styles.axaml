@@ -1,0 +1,63 @@
+﻿<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Design.PreviewWith>
+        <Border Padding="20">
+            <StackPanel Spacing="8">
+                <Button Content="Кнопка с DemoStyles" />
+                <TextBlock Text="Текст с DemoStyles" />
+            </StackPanel>
+        </Border>
+    </Design.PreviewWith>
+
+    <Style Selector="Button">
+        <Setter Property="CornerRadius" Value="5" />
+        <Setter Property="Background" Value="#1E5F8C" />
+        <Setter Property="Foreground" Value="wHITE" />
+    </Style>
+
+    <Style Selector="Window">
+        <Setter Property="Background" Value="Black" />
+    </Style>
+    
+    <Style Selector="DrawerPage">
+        <Setter Property="Background" Value="Black" />
+    </Style>
+    
+    <Style Selector="ContentPage">
+        <Setter Property="Background" Value="Black" />
+    </Style>
+    
+    <Style Selector="UserControl">
+        <Setter Property="Background" Value="Black" />
+    </Style>
+    
+    <Style Selector="ComboBoxItem">
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+
+    <Style Selector="TextBlock">
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+
+    <Style Selector="Border.h2">
+        <Setter Property="Background" Value="#131313" />
+        <Setter Property="BorderBrush" Value="White" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="4" />
+    </Style>
+    
+    <Style Selector="ContentPage.h2">
+        <Setter Property="Background" Value="{DynamicResource Almost-dark}"/>
+        <Setter Property="Foreground" Value="White"/>
+    </Style>
+    
+    <Style Selector="ListBox.h3">
+        <Setter Property="Background" Value="{DynamicResource Almost-dark}"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Padding" Value="10"/>
+    </Style>
+    
+    <Style Selector="Button.h1">
+        <Setter Property="Background" Value="LightSlateGray" />
+    </Style>
+</Styles>

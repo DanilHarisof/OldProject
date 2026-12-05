@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServiceDesk", "ServiceDesk\ServiceDesk.csproj", "{657A4B33-0D90-4278-A69F-78173174CA11}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{657A4B33-0D90-4278-A69F-78173174CA11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{657A4B33-0D90-4278-A69F-78173174CA11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{657A4B33-0D90-4278-A69F-78173174CA11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{657A4B33-0D90-4278-A69F-78173174CA11}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

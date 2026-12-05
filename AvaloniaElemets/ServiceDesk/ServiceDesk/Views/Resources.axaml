@@ -1,0 +1,6 @@
+﻿<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="Gray-Color">DimGray</SolidColorBrush>
+    <SolidColorBrush x:Key="Almost-dark">#1C1C1C</SolidColorBrush>
+</ResourceDictionary>

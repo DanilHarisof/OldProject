@@ -1,0 +1,18 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Timer.MainWindow"
+        Title="Timer" Background="White">
+    <StackPanel Orientation="Vertical" VerticalAlignment="Center">
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+			<TimePicker x:Name="Time" SelectedTimeChanged="Time_SelectedTimeChanged"></TimePicker>
+		</StackPanel>
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+			<Label Foreground="Black">Времени осталось: </Label>
+			<Label x:Name="TimeOstalos"></Label>
+		</StackPanel>
+		<Label HorizontalAlignment="Center" Foreground="Red" FontSize="20" Name="WakeUp"></Label>
+	</StackPanel>
+</Window>

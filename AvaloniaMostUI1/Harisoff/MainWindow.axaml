@@ -1,0 +1,54 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="800"
+		Background="LightGray"
+		x:Class="Harisoff.MainWindow"
+		Title="practica20-21">
+
+	<StackPanel>
+		<TextBlock>ФИО участника</TextBlock>
+		<TextBox Name="Klient" Height="10"></TextBox>
+
+		<TextBlock>Контактный телефон</TextBlock>
+		<TextBox Name="Phone" Height="10"></TextBox>
+
+		<TextBlock>Выберете спортивную секцию</TextBlock>
+		<ComboBox Margin="5 10 0 0" Width="280" Name="Section">
+			<ComboBoxItem>Футбол</ComboBoxItem>
+			<ComboBoxItem>Баскетбол</ComboBoxItem>
+			<ComboBoxItem>Волейбол</ComboBoxItem>
+			<ComboBoxItem>Плаванье</ComboBoxItem>
+			<ComboBoxItem>Теннис</ComboBoxItem>
+		</ComboBox>
+
+		<TextBlock VerticalAlignment="Center">Дата начала занятий</TextBlock>
+		<DatePicker Name="DateStart" Margin="9 5"></DatePicker>
+
+		<TextBlock VerticalAlignment="Center">Время начала занятий</TextBlock>
+		<TimePicker Name="TimeStart" Margin="9 5"></TimePicker>
+
+		<TextBlock>Уровень подготовки</TextBlock>
+		<StackPanel Orientation="Vertical">
+			<RadioButton Margin="10 0 0 0" Name="Begginer">Начинающий</RadioButton>
+			<RadioButton Margin="10 0 0 0" Name="Midle">Любитель</RadioButton>
+			<RadioButton Margin="10 0 0 0" Name="HardTrained">Профессионал</RadioButton>
+		</StackPanel>
+
+		<TextBlock>Дополнительные услуги</TextBlock>
+		<StackPanel Orientation="Vertical">
+			<CheckBox Margin="10 0 0 0" Name="Individ">Индивидуальные тренировки</CheckBox>
+			<CheckBox Margin="10 0 0 0" Name="Inventar">Аренда инвентаря</CheckBox>
+			<CheckBox Margin="10 0 0 0" Name="Medicine">Медицинское сопровождение</CheckBox>
+		</StackPanel>
+
+		<Button Name="Bron" Click="Bron_Click" Background="LightSeaGreen" Margin="5">Оформить заявку</Button>
+
+		<TextBlock Name="Errors"></TextBlock>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="Output"></TextBlock>
+		</StackPanel>
+	</StackPanel>
+</Window>

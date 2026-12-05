@@ -1,0 +1,16 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ServiceDesk.Views.ReportWindow"
+        Width="400" Height="300">
+    
+    <Border Classes="h2">
+        <StackPanel Margin="20" Spacing="10">
+
+            <TextBlock Text="отчёт за смену" FontSize="25" FontWeight="Bold" HorizontalAlignment="Center"/>
+            <TextBlock Text="Всего заявок: 3" />
+            <TextBlock Text="Готово: 1" />
+            <TextBlock Text="В работе: 1" />
+            <TextBlock Text="Принято: 1" />
+        </StackPanel>
+    </Border>
+</Window>

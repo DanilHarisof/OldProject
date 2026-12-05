@@ -1,0 +1,39 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="200" d:DesignHeight="250"
+		x:Class="Practica13_14.MainWindow"
+		Title="Решалка 1488÷67=?"
+		Background="DarkGray">
+
+	<StackPanel Orientation="Vertical" VerticalAlignment="Center" HorizontalAlignment="Center">
+		<GroupBox Background="LightGray">
+			<StackPanel>
+				<StackPanel Orientation="Horizontal">
+					<TextBlock>Было примеров: </TextBlock>
+					<TextBlock Name="CountSolved">0</TextBlock>
+				</StackPanel>
+				<StackPanel Orientation="Horizontal">
+					<TextBlock Name="Multiplirer" VerticalAlignment="Center"></TextBlock>
+					<TextBox Name="Answer_field" KeyDown="Answer_KeyDown"></TextBox>
+				</StackPanel>
+				<TextBlock Name="IsCorrect"></TextBlock>
+			</StackPanel>
+		</GroupBox>
+
+		<TextBlock FontSize="20">Статистика:</TextBlock>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Foreground="DarkRed">Количество верных:</TextBlock>
+			<TextBlock Foreground="DarkRed" Name="NumberCorrect">0</TextBlock>
+		</StackPanel>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Foreground="DarkGreen">Количество неверных:</TextBlock>
+			<TextBlock Foreground="DarkGreen" Name="NumberIncorrect">0</TextBlock>
+		</StackPanel>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Foreground="Yellow">Серия верных:</TextBlock>
+			<TextBlock Foreground="Yellow" Name="SerieCorrect">0</TextBlock>
+		</StackPanel>
+	</StackPanel>
+</Window>

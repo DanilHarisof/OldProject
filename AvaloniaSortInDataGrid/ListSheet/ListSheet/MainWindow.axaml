@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		x:Class="ListSheet.MainWindow"
+		Title="ListSheet">
+	<StackPanel>
+		<ListBox Name="UserLB0">
+			<ListBoxItem Content="sdiogsjig"></ListBoxItem>
+			<ListBoxItem Content="sdiogsjig"></ListBoxItem>
+			<TextBlock>wegweg</TextBlock>
+			<Image Height="30" Source="\MyImages\Krest.png"></Image>
+		</ListBox>
+
+		<ListBox Name="UserLB" Margin="0 10" SelectionChanged="UserLB_SelectionChanged"></ListBox>
+
+		<TextBox Margin="10" Name="SelectUserTB"></TextBox>
+
+	</StackPanel>
+</Window>

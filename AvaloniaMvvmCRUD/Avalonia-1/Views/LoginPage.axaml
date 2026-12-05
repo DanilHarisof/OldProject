@@ -1,0 +1,23 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:Avalonia_1.ViewModels" 
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:DataType="vm:LoginPageViewModel"
+             x:Class="Avalonia_1.Views.LoginPage">
+    <Grid RowDefinitions="Auto, *, Auto" Margin="10">
+        <TextBox Grid.Row="0" Text="{Binding SearchText}"
+                 Watermark="Поиск по имени..." Margin="0,0,0,10"/>
+        <DataGrid IsReadOnly="True" Grid.Row="1" Name="MainDataGridUsers" ItemsSource="{Binding Users}"  SelectedItem="{Binding SelectedUser}" DoubleTapped="MainDataGridUsers_DoubleTapped">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ФИО" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Телефон" Binding="{Binding PhoneNumber}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Добавить" x:Name="btnTest" Margin="0,10,0,0" HorizontalAlignment="Center" Click="btnTest_Click"/>
+            <Button Content="Удалить" x:Name="btnDelete" Margin="0,10,0,0" HorizontalAlignment="Center" Click="btnDelete_Click"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

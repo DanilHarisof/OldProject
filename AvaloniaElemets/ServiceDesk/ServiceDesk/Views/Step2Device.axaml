@@ -1,0 +1,26 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.Step2Device">
+
+    <StackPanel Margin="24" Spacing="10">
+        <TextBlock Text="Тип устройства:" />
+        
+        <ComboBox SelectedIndex="0">
+            <ComboBoxItem>Ноутбук</ComboBoxItem>
+            <ComboBoxItem>Смартфон</ComboBoxItem>
+            <ComboBoxItem>Бытовая техника</ComboBoxItem>
+        </ComboBox>
+        
+        <TextBlock Text="Модель:" />
+        <TextBox />
+        
+        <TextBlock Text="Поломка:" />
+        <TextBox AcceptsReturn="True"/>
+        
+        <StackPanel Orientation="Horizontal">
+            <Button Name="Undo" Content="Назад" Click="Undo_OnClick" />
+            <Button Name="Next" Content="Далее" Click="NextClicked" />
+        </StackPanel>
+    </StackPanel>
+
+</UserControl>

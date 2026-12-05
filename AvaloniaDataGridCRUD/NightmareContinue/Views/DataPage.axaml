@@ -1,0 +1,24 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+			 xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+			 mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+			 x:Class="NightmareContinue.DataPage"
+			 xmlns:vm="using:NightmareContinue.ViewModels"
+			 x:DataType="vm:DataPageViewModel">
+	<StackPanel>
+		<TextBox Text="{Binding SearchText}" TextChanged="TextBox_TextChanged"></TextBox>
+
+		<DataGrid Name="BooksDG" IsReadOnly="True" DoubleTapped="BooksDG_DoubleTapped" ItemsSource="{Binding Books}" AutoGenerateColumns="False">
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Название" Binding="{Binding Name}"></DataGridTextColumn>
+				<DataGridTextColumn Header="Год" Binding="{Binding Year}"></DataGridTextColumn>
+				<DataGridTextColumn Header="Автор" Binding="{Binding Author}"></DataGridTextColumn>
+				<DataGridTextColumn Header="Жанр" Binding="{Binding Genre.GenreName}"></DataGridTextColumn>
+			</DataGrid.Columns>
+		</DataGrid>
+
+		<Button Name="AddBtn" Click="AddBtn_Click">Добавить</Button>
+		<Button Name="Delete" Click="Delete_Click">Удалить</Button>
+	</StackPanel>
+</UserControl>

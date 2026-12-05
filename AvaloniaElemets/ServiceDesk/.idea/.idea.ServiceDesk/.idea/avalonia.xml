@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="ServiceDesk/App.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/MainWindow.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/ReportWindow.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/Resources.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/ServiceCatalog.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/StatusBadge.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/StatusBadgeTheme.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/Step1Client.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/Step2Device.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/Step3Cost.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/Styles.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/UserControl1.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/ZayavkaCard.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/ZayavkaList.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+        <entry key="ServiceDesk/Views/ZayavkaMiniCard.axaml" value="ServiceDesk/ServiceDesk.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

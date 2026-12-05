@@ -1,0 +1,53 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		x:Class="Practica15_16.MainWindow"
+		Title="Practica15_16" Background="LightSteelBlue">
+	<StackPanel Orientation="Vertical" Background="LightSteelBlue">
+		<TextBlock HorizontalAlignment="Center" FontSize="30">ОКНО АВТОРИЗАЦИИ</TextBlock>
+
+		<!--Уровень полей-->
+		<StackPanel Orientation="Horizontal">
+
+			<!--Левая часть-->
+			<GroupBox Header="Ваши данные" Margin="10 0" Foreground="Black">
+				<StackPanel Orientation="Vertical" Width="400" VerticalAlignment="Center" Margin="0">
+
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Выберете язык ввода:</TextBlock>
+						<TextBox Width="200" Margin="25 0 0 0" Name="Language" KeyDown="Language_KeyDown"></TextBox>
+					</StackPanel>
+
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Введите имя:</TextBlock>
+						<TextBox Margin="93 0 0 0" Name="Name" KeyDown="Name_KeyDown"></TextBox>
+					</StackPanel>
+
+					<StackPanel Orientation="Horizontal">
+						<TextBlock>Введите дaту рождения:</TextBlock>
+						<DatePicker Margin="10 0 0 0" Width="200" Name="BirthDay" SelectedDateChanged="BirthDay_SelectedDateChanged"></DatePicker>
+					</StackPanel>
+				</StackPanel>
+			</GroupBox>
+
+			<!--Правая часть-->
+			<GroupBox Margin="40 0" Height="240" VerticalAlignment="Center">
+				<StackPanel Margin="20 0 0 0" Orientation="Vertical" VerticalAlignment="Center">
+					<StackPanel Orientation="Vertical">
+						<TextBlock HorizontalAlignment="Center">Ваш логин:</TextBlock>
+						<TextBox Name="login"></TextBox>
+					</StackPanel>
+
+					<StackPanel Orientation="Vertical">
+						<TextBlock HorizontalAlignment="Center">Ваш пароль:</TextBlock>
+						<TextBox Name="Password" KeyDown="password_KeyDown"></TextBox>
+					</StackPanel>
+				</StackPanel>
+			</GroupBox>
+		</StackPanel>
+		<!--сООБЩЕНИЕ ОБ ОШИБКЕ-->
+		<TextBlock HorizontalAlignment="Center" Margin="40 20" Foreground="Red" Name="Error"></TextBlock>
+	</StackPanel>
+</Window>

@@ -1,0 +1,23 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Practica15_16.App"
+             RequestedThemeVariant="Default">
+             <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+    <Application.Styles>
+        <FluentTheme />
+        <Style Selector="TextBlock">
+			<Setter Property="VerticalAlignment" Value="Center"></Setter>
+            <Setter Property="FontSize" Value="15"></Setter>
+            <Setter Property="Foreground" Value="Black"></Setter>
+        </Style>
+
+        <Style Selector="TextBox">
+			<Setter Property="Width" Value="200"></Setter>
+        </Style>
+
+        <Style Selector="StackPanel">
+			<Setter Property="Margin" Value="8 40 20 0"></Setter>
+        </Style>
+    </Application.Styles>
+</Application>

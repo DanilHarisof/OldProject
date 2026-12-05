@@ -1,0 +1,11 @@
+﻿using Avalonia.Controls;
+
+namespace ServiceDesk.Views;
+
+public partial class ReportWindow : Window
+{
+    public ReportWindow()
+    {
+        InitializeComponent();
+    }
+}

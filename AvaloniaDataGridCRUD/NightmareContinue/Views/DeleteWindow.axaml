@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Width="100" Height="50"
+        x:Class="NightmareContinue.DeleteWindow"
+        Title="DeleteWindow">
+  <StackPanel>
+	  <TextBlock>Удалить?</TextBlock>
+
+      <StackPanel Orientation="Horizontal">
+		  <Button Name="Yes" Click="Yes_Click">Да</Button>
+          <Button Name="No" Click="No_Click">Нет</Button>
+      </StackPanel>
+  </StackPanel>
+</Window>

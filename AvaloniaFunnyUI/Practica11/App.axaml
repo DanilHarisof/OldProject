@@ -1,0 +1,31 @@
+<Application xmlns="https://github.com/avaloniaui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 x:Class="Practica11.App"
+			 RequestedThemeVariant="Default">
+	<!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+	<Application.Styles>
+		<FluentTheme />
+		<Style Selector="TabItem">
+			<Setter Property="FontSize" Value="14"></Setter>
+			<Setter Property="Margin" Value="0 0"></Setter>
+			<Setter Property="Padding" Value="15"></Setter>
+		</Style>
+
+		<Style Selector="TextBox">
+			<Setter Property="Margin" Value="4 4"></Setter>
+			<Setter Property="Height" Value="5"></Setter>
+			<Setter Property="VerticalAlignment" Value="Center"></Setter>
+		</Style>
+
+		<Style Selector="ComboBox">
+			<Setter Property="Margin" Value="4 4"></Setter>
+			<Setter Property="Height" Value="5"></Setter>
+			<Setter Property="VerticalAlignment" Value="Center"></Setter>
+		</Style>
+
+		<Style Selector="TextBlock">
+			<Setter Property="VerticalAlignment" Value="Center"></Setter>
+		</Style>
+	</Application.Styles>
+</Application>

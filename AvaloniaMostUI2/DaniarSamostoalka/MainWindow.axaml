@@ -1,0 +1,27 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="DaniarSamostoalka.MainWindow"
+        Title="DaniarSamostoalka">
+ <StackPanel Margin="15">
+        <TextBlock>Имя клиента</TextBlock>
+        <TextBox Name="Client"></TextBox>
+
+        <TextBlock>Город</TextBlock>
+        <TextBox Name="City" ></TextBox>
+
+        <TextBlock>Дата заезда</TextBlock>
+        <DatePicker Name="GoIn"></DatePicker>
+
+        <TextBlock>Дата выезда</TextBlock>
+        <DatePicker Name="GoOut"></DatePicker>
+
+        <TextBlock Name="Cost"></TextBlock>
+
+        <Button Name="Input" Click="Input_Click">Забронировать</Button>
+
+        <TextBlock Name="Result"></TextBlock>
+    </StackPanel>
+</Window>

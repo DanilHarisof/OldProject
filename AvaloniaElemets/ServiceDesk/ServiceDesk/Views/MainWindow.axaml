@@ -1,0 +1,44 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:ServiceDesk.Views"
+        x:Class="ServiceDesk.Views.MainWindow"
+        Width="1000" Height="700">
+
+    <Grid RowDefinitions="Auto,*">
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="12" Margin="12">
+            <TextBlock Text="Danil Company" FontSize="16" VerticalAlignment="Center" Foreground="White"/>
+            <Button Content="Отчёт" Click="ReportClicked" Classes="h1" />
+            <Button Content="Меню" Click="MenuClicked" Classes="h1" />
+        </StackPanel>
+
+        <DrawerPage Grid.Row="1" Name="Shell" Background="{DynamicResource Gray-Color} ">
+            <DrawerPage.DrawerHeader>
+                <TextBlock Text="Меню" Foreground="Black" HorizontalAlignment="Center" Height="30" VerticalAlignment="Center" />
+            </DrawerPage.DrawerHeader>
+
+            <DrawerPage.Content>
+                <NavigationPage Name="NavPage" >
+                    <ContentPage Header="Заявки" Foreground="Black" Classes="h2" Background="{DynamicResource Gray-Color} ">
+                        <views:ZayavkaList />
+                    </ContentPage>
+                </NavigationPage>
+            </DrawerPage.Content>
+            
+            <DrawerPage.Drawer>
+                <ListBox Background="DarkGray">
+                    <ListBoxItem Tapped="ZayavkiTapped" Background="DarkGray">Заявки</ListBoxItem>
+                    <ListBoxItem Background="DarkGray">Клиенты</ListBoxItem>
+                    <ListBoxItem Background="DarkGray">Статистика</ListBoxItem>
+                    <ListBoxItem Background="DarkGray">Настройки</ListBoxItem>
+                    <ListBoxItem Tapped="CatalogTapped" Background="DarkGray">Каталог услуг</ListBoxItem>
+                </ListBox>
+            </DrawerPage.Drawer>
+
+            <DrawerPage.DrawerFooter>
+                <TextBlock Text="Харисов Данил" Foreground="Black" HorizontalAlignment="Center" />
+            </DrawerPage.DrawerFooter>
+
+        </DrawerPage>
+    </Grid>
+
+</Window>

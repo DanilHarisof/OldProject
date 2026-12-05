@@ -1,0 +1,79 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="750"
+		MaxWidth="300" Background="LightGray" MaxHeight="750"
+		x:Class="Harisoff.MainWindow"
+		Title="Harisoff">
+
+	<StackPanel>
+		<TextBlock>Имя клиента</TextBlock>
+		<TextBox Name="Klient"></TextBox>
+
+		<TextBlock>Выберете пол</TextBlock>
+		<ComboBox Margin="5 10 0 0" Width="280" Name="Gender">
+			<ComboBoxItem>Муж</ComboBoxItem>
+			<ComboBoxItem>Жен</ComboBoxItem>
+		</ComboBox>
+
+		<TextBlock>Выберете пол 2</TextBlock>
+		<ComboBox Margin="5 10 0 0" Width="280" Name="Gender2"></ComboBox>
+
+		<TextBlock>Город</TextBlock>
+		<TextBox Name="City"></TextBox>
+
+		<StackPanel  Orientation="Horizontal">
+			<TextBlock VerticalAlignment="Center">Дата заезда</TextBlock>
+			<CalendarDatePicker Name="Zaezd" Margin="9 5"></CalendarDatePicker>
+		</StackPanel>
+
+		<StackPanel  Orientation="Horizontal">
+			<TextBlock VerticalAlignment="Center">Дата выезда</TextBlock>
+			<CalendarDatePicker Name="Veezd" Margin="5 5"></CalendarDatePicker>
+		</StackPanel>
+
+		<TextBlock>Завтрак нужен?</TextBlock>
+		<StackPanel Orientation="Horizontal">
+			<RadioButton Margin="10 0 0 0" Name="YesBreakfast">C завтраком</RadioButton>
+			<RadioButton Margin="10 0 0 0" Name="NoBreakfast">Без завтрака</RadioButton>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Margin="10 10 0 0">Цена за сутки</TextBlock>
+			<TextBlock Name="Cost"></TextBlock>
+		</StackPanel>
+
+		<Button Name="Bron" Click="Bron_Click" Background="LightSeaGreen" Margin="5">Забронировать номер</Button>
+
+		<TextBlock Name="Errors"></TextBlock>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="KlientItog"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="CytiItog"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="ZaezsItog"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="VeezdItog"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="DaysCount"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="CostItog"></TextBlock>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal">
+			<TextBlock Name="OstalosDays"></TextBlock>
+		</StackPanel>
+	</StackPanel>
+</Window>

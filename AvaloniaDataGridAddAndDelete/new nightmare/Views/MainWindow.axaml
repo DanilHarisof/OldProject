@@ -1,0 +1,34 @@
+<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:models="using:new_nightmare.Models"
+		mc:Ignorable="d" Width="800" Height="450"
+		x:Class="new_nightmare.Views.MainWindow"
+		Icon="/Assets/avalonia-logo.ico"
+		xmlns:vm="using:new_nightmare.Models" 
+		x:DataType="vm:Student"
+		Title="new_nightmare">
+
+	<StackPanel>
+		<StackPanel Orientation="Horizontal">
+			<TextBlock>Поиск</TextBlock>
+			<TextBox Name="SearchBox" TextChanged="SearchBox_TextChanged"></TextBox>
+		</StackPanel>
+
+		<DataGrid AutoGenerateColumns="False"  Name="StudentsDG" 
+				   IsReadOnly="True">
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="ФИО" Binding="{Binding Fio}"></DataGridTextColumn>
+				<DataGridTextColumn Header="День рождения" Binding="{Binding Birthday}"></DataGridTextColumn>
+				<DataGridTextColumn Header="Средний бал" Binding="{Binding AvgMark}"></DataGridTextColumn>
+				<DataGridTextColumn Header="Группа" Binding="{Binding Group.GroupName}"></DataGridTextColumn>
+			</DataGrid.Columns>
+		</DataGrid>
+
+		<StackPanel Orientation="Horizontal">
+			<Button Name="DeleteBtn" Click="DeleteBtn_Click">Удалить</Button>
+			<Button Name="AddBtn" Click="AddBtn_Click">Добавить</Button>
+		</StackPanel>
+	</StackPanel>
+</Window>

@@ -1,0 +1,39 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		x:Class="ListSheet.DataGridWindow"
+		Title="DataGridWindow">
+	<StackPanel>
+
+		<StackPanel Orientation="Horizontal" Margin="10">
+
+			<TextBlock Margin="5">Поиск</TextBlock>
+			<TextBox TextChanged="SearchTB_TextChanged" Name="SearchTB" Width="200"></TextBox>
+
+			<TextBlock>Сортировка</TextBlock>
+			<ComboBox Name="SortCB" SelectionChanged="SortCB_SelectionChanged">
+				<ComboBoxItem>По умолчанию</ComboBoxItem>
+				<ComboBoxItem>А-Я</ComboBoxItem>
+				<ComboBoxItem>Я-А</ComboBoxItem>
+			</ComboBox>
+
+			<TextBlock>Фильтрация</TextBlock>
+			<ComboBox Name="FilterCB" SelectionChanged="FilterCB_SelectionChanged"></ComboBox>
+
+		</StackPanel>
+
+		<DataGrid Name="UsersDG" AutoGenerateColumns="True" GridLinesVisibility="All"></DataGrid>
+
+		<DataGrid AutoGenerateColumns="False" Name="UsersMyColumnDG" Margin="25" GridLinesVisibility="All" x:CompileBindings="False">
+
+			<DataGrid.Columns>
+				<DataGridTextColumn Header="Номер" Binding="{Binding Id}"/>
+				<DataGridTextColumn Header="Фио" Binding="{Binding FIO}"/>
+				<DataGridTextColumn Header="Должность" Binding="{Binding Role}"/>
+				<DataGridTextColumn Header="Дата" Binding="{Binding DayOfBirth, StringFormat=dd-MM-yyyy}"/>
+			</DataGrid.Columns>
+		</DataGrid>
+	</StackPanel>
+</Window>

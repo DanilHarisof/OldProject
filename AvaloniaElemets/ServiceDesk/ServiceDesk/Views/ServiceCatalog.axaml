@@ -1,0 +1,13 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.ServiceCatalog">
+    
+    <StackPanel Margin="16" Spacing="8">
+        <TextBlock Text="Каталог услуг" Classes="h1" FontSize="24"/>
+        
+        <ListBox Name="CatalogList" CornerRadius="4" Padding="10" Classes="h3"/>
+        
+        <Button Name="Undo" Click="Undo_OnClick" Margin="20 0">Назад</Button>
+    </StackPanel>
+    
+</UserControl>

@@ -1,0 +1,15 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ServiceDesk.Views.ZayavkaList">
+    
+    <Grid RowDefinitions="Auto,*" Margin="16">
+        
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="12" Margin="0,0,0,12">
+            <TextBlock Foreground="White" Text="Заявки" Classes="h1" FontSize="24"/>
+            <Button Foreground="White" Content="Новая заявка" Click="NewClicked"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="1" Name="CardsHost"></StackPanel>
+    </Grid>
+    
+</UserControl>

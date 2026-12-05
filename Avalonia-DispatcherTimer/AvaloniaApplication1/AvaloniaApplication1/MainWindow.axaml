@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="550"
+        x:Class="AvaloniaApplication1.MainWindow"
+        Title="AvaloniaApplication1" FontSize="20">
+    <StackPanel Margin="15">
+        <Label Name="ClockLb"></Label>
+        <Label>Введиет ФИО</Label>
+        <TextBox Name="FIOTb"></TextBox>
+        <Label>Дата рождения</Label>
+        <CalendarDatePicker Name="BirtOfDay"></CalendarDatePicker>
+        <StackPanel Orientation="Horizontal">
+            <StackPanel>
+                <Label Margin="0 20 0 0">Дата доставки заказа</Label>
+                <Calendar Name="OrderDay" SelectedDatesChanged="OrderDay_SelectedDatesChanged"></Calendar>
+            </StackPanel>
+            <StackPanel Margin="10">
+                <Label Margin="0 20 0 0">Время доставки заказа</Label>
+                <TimePicker Name="OrderTime" SelectedTimeChanged="OrderTime_SelectedTimeChanged"></TimePicker>
+                <Label Margin="0 20 0 0">Номер заказа</Label>
+                <Label Name="OrderNumber"></Label>
+                <Label>Полная информация о заказе</Label>
+                <TextBlock TextWrapping="Wrap" Name="InformationOrderTb"></TextBlock>
+
+                <Label Name="TimeToOrder"></Label>
+            </StackPanel>
+        </StackPanel>
+    </StackPanel>
+</Window>
